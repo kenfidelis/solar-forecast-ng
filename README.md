@@ -142,6 +142,13 @@ PV system baseline modelled using [pvlib](https://pvlib-python.readthedocs.io/) 
 - API development (FastAPI) and interactive dashboards (Streamlit)
 - Containerised deployment (Docker)
 
+## Dashboard
+
+Interactive Streamlit dashboard comparing forecast vs actual PV generation across Nigerian climate zones.
+
+![Lagos — Tropical Humid](assets/dashboard-lagos.png)
+![Sokoto — Sahel Arid](assets/dashboard-sokoto.png)
+
 ## Background
 
 This project builds on practical experience from 50+ solar PV installations across Nigeria and MSc research in hybrid renewable energy grid integration ([published on Zenodo](https://zenodo.org/records/16934221)).
